@@ -1,0 +1,58 @@
+import type { Service } from "@/types/service";
+
+export const sampleServices: Service[] = [
+  {
+    _id: "s1",
+    serviceName: "Royal Garden Venue",
+    category: "Wedding Venues",
+    price: 150000,
+    location: "Dhaka",
+    images: ["/images/venues.jpg"],
+    vendor: { name: "Sample Vendor" },
+  },
+  {
+    _id: "s2",
+    serviceName: "Cinematic Wedding Films",
+    category: "Photography & Videography",
+    price: 60000,
+    location: "Chattogram",
+    images: ["/images/photography.jpg"],
+    vendor: { name: "Sample Vendor" },
+  },
+  {
+    _id: "s3",
+    serviceName: "Floral Stage Decoration",
+    category: "Decoration & Florist",
+    price: 45000,
+    location: "Sylhet",
+    images: ["/images/decoration.jpg"],
+    vendor: { name: "Sample Vendor" },
+  },
+  {
+    _id: "s4",
+    serviceName: "Traditional Wedding Feast",
+    category: "Catering Services",
+    price: 90000,
+    location: "Dhaka",
+    images: ["/images/catering.jpg"],
+    vendor: { name: "Sample Vendor" },
+  },
+  {
+    _id: "s5",
+    serviceName: "Bridal Makeup Package",
+    category: "Makeup & Styling",
+    price: 25000,
+    location: "Khulna",
+    images: ["/images/makeup.jpg"],
+    vendor: { name: "Sample Vendor" },
+  },
+  {
+    _id: "s6",
+    serviceName: "Bridal & Groom Outfits",
+    category: "Wedding Fashion",
+    price: 55000,
+    location: "Rajshahi",
+    images: ["/images/fashion.jpg"],
+    vendor: { name: "Sample Vendor" },
+  },
+];
