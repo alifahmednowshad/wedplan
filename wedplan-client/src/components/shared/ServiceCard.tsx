@@ -21,7 +21,7 @@ export default function ServiceCard({ service }: { service: Service }) {
             className="object-cover"
           />
         )}
-        <Badge className="absolute left-3 top-3 bg-white/95 text-primary hover:bg-white">
+        <Badge className="absolute left-3 bottom-3 bg-white/95 text-primary hover:bg-white">
           {service.category}
         </Badge>
       </div>
