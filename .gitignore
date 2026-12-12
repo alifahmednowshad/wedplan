@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# env files (কখনো push করবেন না)
+.env
+.env.*
+!.env.example
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+
+# vercel
+.vercel
+
+# editor
+.vscode/*
+!.vscode/extensions.json
